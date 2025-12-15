@@ -12,6 +12,6 @@ FetchContent_Declare(SFML
         SYSTEM)
 FetchContent_MakeAvailable(SFML)
 
-add_executable(Aimlab src/main.cpp src/Game.h src/Target.h src/Background.h)
+add_executable(Aimlab src/main.cpp src/Target.h src/Background.h)
 target_compile_features(Aimlab PRIVATE cxx_std_17)
 target_link_libraries(Aimlab PRIVATE SFML::Graphics)
